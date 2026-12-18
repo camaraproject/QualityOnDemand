@@ -5,8 +5,7 @@
 | Orange | Sylvain Morel | SylMOREL |
 | Orange | Patrice Conil | patrice-conil |
 | Spry Fox Networks | Ramesh Shanmugasundaram | sfnuser |
-| Telefonica | Jose Luis Urien | jlurien |
-| Telefonica | Jesus Peña| jpengar |
+| Telefonica | Alberto Ramos | albertoramosmonagas |
 | Vodafone | Eric Murray | eric-murray |
 | Verizon/ 5GFF| Syed Rehman | SyeddR |
 | Verizon/ 5GFF| Mahesh Chapalamadugu | maheshc01 |
